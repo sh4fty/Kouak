@@ -1,0 +1,20 @@
+{
+  "name": "kouak",
+  "version": "1.0.0",
+  "description": "Application de chat en temps réel",
+  "main": "index.js",
+  "scripts": {
+    "install-all": "cd backend && npm install && cd ../frontend && npm install",
+    "dev": "concurrently \"cd backend && npm run dev\" \"cd frontend && npm start\"",
+    "dev:network": "concurrently \"cd backend && npm run dev\" \"cd frontend && npm run start:network\"",
+    "start-backend": "cd backend && npm start",
+    "start-frontend": "cd frontend && npm start",
+    "build-frontend": "cd frontend && npm run build"
+  },
+  "keywords": ["chat", "socket.io", "react", "nodejs", "express"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
